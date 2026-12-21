@@ -14,10 +14,11 @@ A beginner-friendly learning repository documenting my journey into computer vis
 | Day | Topic | Status |
 |-----|-------|--------|
 | 01 | Image and OpenCV Basics | Completed |
+| 02 | Advanced image processing | Completed|
 
 ## Project Structure
 
-- `day<i>` — Day <i> notes and experiments
+- `day<i>` — Day i notes and experiments
 - `README.md` — Project introduction
 - `CHANGELOG.md` — Record of project changes
 
