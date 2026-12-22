@@ -14,7 +14,8 @@ A beginner-friendly learning repository documenting my journey into computer vis
 | Day | Topic | Status |
 |-----|-------|--------|
 | 01 | Image and OpenCV Basics | Completed |
-| 02 | Advanced image processing | Completed|
+| 02 | Advanced image processing | Completed |
+| 03 | Convolution and filtering | Completed |
 
 ## Project Structure
 
