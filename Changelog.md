@@ -9,6 +9,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.4] - 2026-12-23
+
+### Added
+- Add Day 04 Jupyter Notebook.
+- Add notes on gradient and sobel operator.
+- Add notes on Canny edge detection.
+- Add code boxes conducting the related experiments.
+
+### Changed
+- Change project README and changelog.
+
+
 ## [0.0.3] - 2026-12-22
 
 ### Added

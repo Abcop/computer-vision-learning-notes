@@ -16,6 +16,7 @@ A beginner-friendly learning repository documenting my journey into computer vis
 | 01 | Image and OpenCV Basics | Completed |
 | 02 | Advanced image processing | Completed |
 | 03 | Convolution and filtering | Completed |
+| 04 | Gradient and Canny edge detection | Completed |
 
 ## Project Structure
 
