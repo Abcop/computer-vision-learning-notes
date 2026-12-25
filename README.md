@@ -17,6 +17,7 @@ A beginner-friendly learning repository documenting my journey into computer vis
 | 02 | Advanced image processing | Completed |
 | 03 | Convolution and filtering | Completed |
 | 04 | Gradient and Canny edge detection | Completed |
+| 05 | Binarization, morphology and contour detection | Completed |
 
 ## Project Structure
 

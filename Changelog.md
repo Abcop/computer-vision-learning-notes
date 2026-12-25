@@ -9,6 +9,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.0.5] - 2026-12-25
+
+### Added
+- Add Day 05 Jupyter Notebook.
+- Add notes on binarization(Otsu method).
+- Add notes on morphology and contour detection.
+- Add code boxes conducting the related experiments.
+
+### Changed
+- Change project README and changelog.
+
 ## [0.0.4] - 2026-12-23
 
 ### Added
